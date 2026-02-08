@@ -1,40 +1,156 @@
-body {
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
   font-family: 'Arial', sans-serif;
+}
+
+body {
   background-color: #ffe6f0;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 100vh;
-}
-
-.container {
-  text-align: center;
-}
-
-h1 {
-  color: #ff3399;
-}
-
-p {
-  font-size: 18px;
   color: #333;
 }
 
-.heart {
-  width: 150px;
-  margin: 20px 0;
+/* Header */
+header {
+  background-color: #ff4d88;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
 }
 
-button {
-  padding: 10px 20px;
-  font-size: 16px;
-  background-color: #ff66b3;
-  color: white;
-  border: none;
-  border-radius: 10px;
+header h1 {
+  font-size: 2.2rem;
+}
+
+header p {
+  margin-top: 10px;
+  font-size: 1.1rem;
+}
+
+/* Main */
+main {
+  padding: 30px 20px;
+}
+
+/* Message */
+.message {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.message h2 {
+  color: #ff4d88;
+  margin-bottom: 10px;
+}
+
+/* Gallery */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s;
   cursor: pointer;
 }
 
-button:hover {
-  background-color: #ff3399;
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+  background-color: #ff4d88;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+/* ========================= */
+/* CENTER MESSAGE MODAL */
+/* ========================= */
+
+
+/* ========================= */
+/* CENTER BUTTON */
+/* ========================= */
+
+.button-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 40px 0;
+}
+
+.love-btn {
+  padding: 15px 30px;
+  font-size: 18px;
+  background-color: #ff4d88;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.love-btn:hover {
+  background-color: #ff1a66;
+  transform: scale(1.05);
+}
+
+
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+
+  /* This centers the modal */
+  justify-content: center;
+  align-items: center;
+
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  padding: 30px 25px;
+  border-radius: 18px;
+  text-align: center;
+  max-width: 320px;
+  width: 85%;
+  font-size: 18px;
+  position: relative;
+  animation: popIn 0.3s ease;
+}
+
+.close {
+  position: absolute;
+  top: 12px;
+  right: 18px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Cute animation */
+@keyframes popIn {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
 }

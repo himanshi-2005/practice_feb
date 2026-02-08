@@ -1,17 +1,85 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>For My Love 💖</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="container">
-    <h1>Hi Love! 😘</h1>
-    <p>This is my special surprise for you 💌</p>
-    <img src="images/heart.png" alt="Heart" class="heart">
-    <button onclick="alert('I love you 😍')">Click me 💖</button>
+
+  <!-- Header -->
+  <header>
+    <h1>For You, My Love 💕</h1>
+    <p>A little surprise made with love</p>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <section class="message">
+      <h2>Hi Babe 😘</h2>
+      <p>
+        This page is just for you.  
+        Every picture, every word… it’s all us 💌
+      </p>
+    </section>
+
+    <!-- Image Gallery -->
+    <section class="gallery">
+      <img src="images/WhatsApp Image 2026-02-07 at 9.30.39 PM (1).jpeg"
+           alt="Memory 1"
+           onclick="showMessage('You make my world brighter every single day ❤️')">
+
+      <img src="images/WhatsApp Image 2026-02-07 at 9.30.39 PM (2).jpeg"
+           alt="Memory 2"
+           onclick="showMessage('Every moment with you is my favorite memory 💕')">
+
+      <img src="images/WhatsApp Image 2026-02-07 at 9.30.39 PM (3).jpeg"
+           alt="Memory 3"
+           onclick="showMessage('With you, life feels extra special ✨')">
+
+      <img src="images/WhatsApp Image 2026-02-07 at 9.30.39 PM.jpeg"
+           alt="Memory 4"
+           onclick="showMessage('I choose you today, tomorrow, and always 💖')">
+
+      <img src="images/WhatsApp Image 2026-02-07 at 9.31.28 PM.jpeg"
+           alt="Memory 5"
+           onclick="showMessage('This page exists because you mean everything to me 🥹❤️')">
+    </section>
+
+    <!-- Center Button -->
+<section class="button-section">
+  <button class="love-btn" onclick="showMessage('I love you yuvi 💖')">
+    Click Me 💌
+  </button>
+</section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>Made with ❤️ by Himanshi</p>
+  </footer>
+
+  <!-- CENTER MODAL -->
+  <div id="messageModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">×</span>
+      <p id="modalText"></p>
+    </div>
   </div>
+
+  <!-- JavaScript -->
+  <script>
+    function showMessage(message) {
+      document.getElementById("modalText").innerText = message;
+      document.getElementById("messageModal").style.display = "flex";
+    }
+
+    function closeModal() {
+      document.getElementById("messageModal").style.display = "none";
+    }
+  </script>
+
 </body>
 </html>
